@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Nova AI",
+    "slug": "nova-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.novaai.assistant",
+      "permissions": ["RECORD_AUDIO", "INTERNET"]
+    },
+    "plugins": [
+      ["expo-speech-recognition", {
+        "microphonePermission": "Nova needs microphone access for voice chat.",
+        "speechRecognitionPermission": "Nova uses speech recognition to understand your requests."
+      }]
+    ]
+  }
+}
